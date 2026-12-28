@@ -1,6 +1,6 @@
 # Wiki Data Integration Catalog
 
-> Automatically generated on 2026-12-21T11:35:59.863Z
+> Automatically generated on 2026-12-28T12:52:24.952Z
 
 This document outlines all available data sources discovered on the official Wiki. Select the data points you wish to integrate into the visualization dashboard.
 
@@ -21,7 +21,6 @@ This document outlines all available data sources discovered on the official Wik
 ### Available Fields (Detected from Samples)
 | Field Name | Example Value |
 |------------|---------------|
-| Section: 简介 | 2号仓库位于繁忙的欧拉港口，它看似极为平常，却有着特殊的用途。据情报透露，从欧泊提纯中心运输来的晶体被系统随机调配到了某个编号为02的仓库内…… |
 | Section: 地形图 | N/A |
 | Section: 地图概览 | RLQ.push(['jquery', () => { $(function(){ const swipers = []; Object.assign(mw.bwiki = mw.bwiki... |
 | Section: 更新改动历史 | 2025年8月26日更新 |
